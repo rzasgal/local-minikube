@@ -1,0 +1,2 @@
+- kubectl exec -it redis-75bc967cff-5wnvz -- bash
+- minikube tunnel --cleanup
