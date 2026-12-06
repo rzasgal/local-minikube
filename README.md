@@ -1,6 +1,7 @@
 # Local Minikube
 local-minikube cluster
 ## Nodes
+- Opensearch:3.10.1
 - Elasticsearch:7.16.3
 - Kafka:7.2.0
 - Mongodb:4.4.13
